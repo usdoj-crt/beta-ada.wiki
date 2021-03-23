@@ -1,4 +1,4 @@
-# Local development environment guide
+# Local development environment
 
 This guide explains the basics of setting up a Jekyll development environment (installing Ruby, Node.js and related helpful tools), so that you can run and modify a Jekyll-based project on your own computer.
 
