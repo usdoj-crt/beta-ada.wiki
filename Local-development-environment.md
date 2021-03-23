@@ -6,7 +6,7 @@ This guide explains the basics of setting up a Jekyll development environment (i
 There are a couple of pre-requisites that must be installed on your system before you can continue.
 
 ### OS X Environments
-For more recent versions of OS X, the Xcode Command Line Tools are all that is required. You can either install them directly with the following command in the Terminal:
+For more recent versions of OS X, the Xcode Command Line Tools are all that is required. You can install them directly with the following command in the Terminal:
 
 ```shell
 xcode-select --install
