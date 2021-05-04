@@ -47,6 +47,7 @@ Hello world!
 ### 3. Add page content
 1. Using [markdown](https://www.markdownguide.org/basic-syntax/), add your content to the markdown file.
 1. For more advanced content, such as content nested within an accordion, reference the documented [markdown widgets](https://github.com/usdoj-crt/beta-ada/wiki/Markdown-widgets).
+1. In the event that a component is need that does not already have a custom markdown widget, reference the [USWDS documentation](https://designsystem.digital.gov/components/overview/) to copy the HTML markup of the desired component.
 
 ### 4. Push your changes
 #### Atom
