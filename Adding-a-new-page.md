@@ -32,8 +32,8 @@ Within your project folder:
 1. Run `git checkout -b new-unique-page`
 
 ### 2. Create new file(s)
-1. Within Atom, create a new file within the `_pages` directory. Be sure to create the file within a folder that will allow it to be easily found in the future. For example all of the Guide pages (such as Intro to ADA) are found within `_/pages/guides/`. Be sure to give the file a unique name as well, using the format `my-new-page.md` (no spaces or special characters).
-1. Copy and paste the required front matter in as your starting point, replacing with your unique content:
+1. Within Atom, create a new file in the `_pages` directory. Be sure to create the file within a folder that will allow it to be easily found in the future. For example all of the guide pages (such as Intro to ADA) are found within `_/pages/guides/`. Be sure to give the file a unique name as well, using the format `my-new-page.md` (no spaces or special characters).
+1. Copy and paste the required front matter in as your starting point, replacing with your own unique content:
 ```
 ---
 title: Introduction to the Americans with Disabilities Act
@@ -45,8 +45,8 @@ Hello world!
 ```
 
 ### 3. Add page content
-1. Using [markdown](https://www.markdownguide.org/basic-syntax/), add your content to the page.
-1. For more advanced content, such as content nested in an accordion, reference the documented [markdown widgets](https://github.com/usdoj-crt/beta-ada/wiki/Markdown-widgets).
+1. Using [markdown](https://www.markdownguide.org/basic-syntax/), add your content to the markdown file.
+1. For more advanced content, such as content nested within an accordion, reference the documented [markdown widgets](https://github.com/usdoj-crt/beta-ada/wiki/Markdown-widgets).
 
 ### 4. Push your changes
 #### Atom
