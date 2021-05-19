@@ -1,5 +1,3 @@
-# Adding a new page
-
 ## Page template
 
 Located at [`_layouts/page.html`](https://github.com/usdoj-crt/beta-ada/blob/main/_layouts/page.html), this is the template that is most frequently used on beta.ada.gov. It is responsible for creating content pages like [Intro to ADA](https://github.com/usdoj-crt/beta-ada/blob/main/_pages/guides/intro-to-ada.md).
