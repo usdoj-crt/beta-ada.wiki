@@ -15,7 +15,8 @@ Attribute | Type | What it does
 `layout` | String | _(optional)_ Set to `page` by default
 `sidenav` | Boolean | _(optional)_ Set to `true` by default, setting to `false` will hide the side navigation
 `lead` | String | _(optional)_ Large text that renders below the `<H1 />`
-`short_title` | String| _(optional)_ Set if you want the side navigation title to differ from the page `title`.
+`short_title` | String| _(optional)_ Set if you want the side navigation title to differ from the page `title`
+`published` | Boolean| _(optional)_ Set to false to prevent the page from being published as part of the build
 
 ## General workflow
 ### 1. Start development server
