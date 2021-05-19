@@ -50,9 +50,15 @@ This widget splits a typical HTML list into two columns.
 This widget adds custom icons in place of traditional HTML bullets.
 ```
 {% list %}
-{% list_item check_circle %}Dogs{% endlist_item %}
-{% list_item check_circle %}Any breed and any size of dog{% endlist_item %}
-{% list_item cancel %}Trained to perform a task directly related to a person’s disability{% endlist_item %}
+{% list_item check_circle %}
+Dogs
+{% endlist_item %}
+{% list_item check_circle %}
+Any breed and any size of dog
+{% endlist_item %}
+{% list_item cancel %}
+Trained to perform a task directly related to a person’s disability
+{% endlist_item %}
 {% endlist %}
 ```
 - At present, the following icon choices are available: `check_circle`, `cancel`, and `error`.
