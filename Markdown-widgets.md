@@ -49,21 +49,10 @@ This widget splits a typical HTML list into two columns.
 ## Icon based list
 This widget adds custom icons in place of traditional HTML bullets.
 ```
-{% capture list %}
-- Dogs
-- Any breed and any size of dog
-- Trained to perform a task directly related to a person’s disability
-{% endcapture %}
-{% include icon-list.html list=list type="green-check" %}
+{% list %}
+{% list_item check_circle %}Dogs{% endlist_item %}
+{% list_item check_circle %}Any breed and any size of dog{% endlist_item %}
+{% list_item cancel %}Trained to perform a task directly related to a person’s disability{% endlist_item %}
+{% endlist %}
 ```
-- At present, the following icon choices are available: `green-check`, `red-x`, and `error`.
-- The icon chosen in the `type` attribute will be used as the default list icon, however any individual list item can be overridden with a different icon type by using the following syntax:
-``` 
-{% capture list %}
-- Dogs
-- Any breed and any size of dog | red-x
-- Trained to perform a task directly related to a person’s disability
-{% endcapture %}
-{% include icon-list.html list=list type="green-check" %}
-```
-In the above example, all of the icons will use `green-check` by default, however `Any breed and any size of dog` will use `red-x`.
+- At present, the following icon choices are available: `check_circle`, `cancel`, and `error`.
