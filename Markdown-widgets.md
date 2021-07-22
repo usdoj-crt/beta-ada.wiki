@@ -2,6 +2,7 @@ The beta.ada.gov website uses several types of markdown based widgets, allowing 
 
 - [Accordion](#accordion)
 - [Column based list](#column-based-list)
+- [Details expandable box](#details-expandable-box)
 - [Icon based list](#icon-based-list)
 
 ***
@@ -45,6 +46,16 @@ This widget splits a typical HTML list into two columns.
 {:.column-list}
 ```
 - It is important to make sure that `{:.column-list}` is added immediately after the table. There cannot be any line breaks otherwise the CSS class will not be applied to the list properly.
+
+## Accordion
+The accordion custom tag creates an expandable box to provide additional detail about a specific term or topic.
+```
+{% details What does <i>substantially limits</i> mean? %}
+The term “substantially limits” is interpreted broadly and is not meant to be a demanding standard. But not every condition will meet this standard. An example of a condition that is not substantially limiting is a mild allergy to pollen.
+{% enddetails %}
+```
+- Replace the title shown in the opening `{% details %}` tag with the title to be shown as the link
+- Do not include any indentation on either the Jekyll tags or the markdown content within the tags (unless for example you are indenting a nested list).
 
 ## Icon based list
 This widget adds custom icons in place of traditional HTML bullets.
