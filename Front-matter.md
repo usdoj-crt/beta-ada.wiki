@@ -24,6 +24,6 @@ card:
     Find out how the ADA is structured, and how it protects the rights of people with disabilities.
   image: landing/intro_ada.jpg
   alt: A teacher and a student sitting at a table signing to one another
-  position: top // Alignment of photo within card (optional)
+  position: top # Alignment of photo within card (optional)
   href: /topics/intro-to-ada/
 ```
