@@ -11,7 +11,7 @@ Attribute | Type | What it does
 `lead` | String | _(optional)_ Large text that renders below the `<H1 />`
 `short_title` | String| _(optional)_ Set if you want the side navigation title to differ from the page `title`
 `published` | Boolean| _(optional)_ Set to `false` to prevent the page from being published
-`featured` | Boolean| _(optional)_ Set to `false` to prevent the page from being published as part of the buildsitemap: false
+`featured` | Boolean| _(optional)_ Set to `false` to prevent the page from being published
 `disclaimer` | Boolean| _(optional)_ Set to `true` to show disclaimer about content being in beta
 `weight` | Number| _(optional)_ Set a numeric value, with the higher the value the earlier in the list it will be displayed
 
