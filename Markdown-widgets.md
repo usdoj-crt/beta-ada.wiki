@@ -3,6 +3,7 @@ The beta.ada.gov website uses several types of markdown based widgets, allowing 
 - [Accordion](#accordion)
 - [Column based list](#column-based-list)
 - [Details expandable box](#details-expandable-box)
+- [External link disclaimer popup](#external-link-disclaimer-popup)
 - [Icon based list](#icon-based-list)
 
 ***
@@ -73,3 +74,14 @@ Trained to perform a task directly related to a person’s disability
 {% endlist %}
 ```
 - At present, the following icon choices are available: `check_circle`, `cancel`, and `error`.
+
+## External link disclaimer popup
+When redirecting to an external, non-government website, DOJ requires a disclaimer to be shown. To activate the disclaimer for a link, add the  `external-link--popup` class.
+
+```
+<a
+  class="external-link--popup"
+  href="https://affecttheverb.com/disabledandhere/"
+  >Disabled And Here photo collection</a
+>
+```
