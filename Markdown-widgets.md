@@ -48,8 +48,8 @@ This widget splits a typical HTML list into two columns.
 ```
 - It is important to make sure that `{:.column-list}` is added immediately after the table. There cannot be any line breaks otherwise the CSS class will not be applied to the list properly.
 
-## Accordion
-The accordion custom tag creates an expandable box to provide additional detail about a specific term or topic.
+## Details expandable box
+The details custom tag creates an expandable box to provide additional detail about a specific term or topic.
 ```
 {% details What does <i>substantially limits</i> mean? %}
 The term “substantially limits” is interpreted broadly and is not meant to be a demanding standard. But not every condition will meet this standard. An example of a condition that is not substantially limiting is a mild allergy to pollen.
