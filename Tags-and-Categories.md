@@ -1,5 +1,3 @@
-# Tags and Categories
-
 Jekyll has first class support for *tags* and *categories* in blog posts.
 
 ## Tags
