@@ -20,7 +20,6 @@ All tags registered in the current site are exposed to Liquid templates via
 two items, where the first item is the name of the tag and the second item being
 *an array of posts* with that tag.
 
-{% raw %}
 ```liquid
 {% for tag in site.tags %}
   <h3>{{ tag[0] }}</h3>
@@ -31,8 +30,6 @@ two items, where the first item is the name of the tag and the second item being
   </ul>
 {% endfor %}
 ```
-{% endraw %}
-
 
 ## Categories
 
