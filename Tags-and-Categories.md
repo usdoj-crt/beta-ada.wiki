@@ -12,7 +12,7 @@ a string entry if it contains whitespace. For example, while front matter
 `"classic hollywood"`, front matter `tags: classic hollywood` will be processed
 into an array of entries `["classic", "hollywood"]`.
 
-Irrespective of the front matter key chosen, Jekyll stores the metadata mapped
+Regardless of the front matter key chosen, Jekyll stores the metadata mapped
 to the plural key which is exposed to Liquid templates.
 
 All tags registered in the current site are exposed to Liquid templates via
