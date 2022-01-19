@@ -28,13 +28,13 @@
     </p>
     <h3>Functions:</h3>
     <p>
-      **reqLoaded**&nbsp;&ndash; Takes no arguments. Is fired when the response from the
+      <strong>reqLoaded</strong>&nbsp;&ndash; Takes no arguments. Is fired when the response from the
         server is loaded. Checks if the response from the server is 200, and if
         it is then parses the response as JSON. The JSON is then fed as input to
         the renderSearchPage function. If the response is not 200, then the template noResults is fed to the renderSearchResults function.
     </p>
     <p>
-      **reqTimeout**&nbsp;&ndash; Takes no arguments. Is fired if there is no response from
+      <strong>reqTimeout</strong>&nbsp;&ndash; Takes no arguments. Is fired if there is no response from
         the server after 5 seconds (5000 ms). The template noResults is fed to the renderSearchResults function.
     </p>
     <p>
@@ -45,14 +45,14 @@
     <h3>Functions:</h3>
     <p>/_assets/js/templates/pagination</p>
     <p>
-      **ellipsisTemplate.js**&nbsp;&ndash; Returns the HTML used to render the ellipses between the
+      <strong>ellipsisTemplate.js</strong>&nbsp;&ndash; Returns the HTML used to render the ellipses between the
         pagination first and last page.
     </p>
     <p>
-      **nextButton.js** &ndash; Returns the HTML used to render the next button.
+      <strong>nextButton.js</strong> &ndash; Returns the HTML used to render the next button.
     </p>
     <p>
-     **pageNumber.js** &ndash; Takes an array of responses as input. Calculates the current
+     <strong>pageNumber.js</strong> &ndash; Takes an array of responses as input. Calculates the current
         page by finding the index of the current offset value in the response
         array. Uses the length of the response array to determine the final
         page. Creates content string using those two values, and sets that
@@ -60,14 +60,14 @@
         paragraph element to the end of the pagination nav item.
     </p>
     <p>
-      **paginationButtonTemplate.js** &ndash; Inputs: offsetVal, index, and results array. Reads the current offset
+      <strong>paginationButtonTemplate.js</strong> &ndash; Inputs: offsetVal, index, and results array. Reads the current offset
         from the URL, and initializes a few variables. Depending on whether the
         current offset value matches that of the input offset value, the aria
         label for the anchor tag is changed. The function returns the button
         HTML with the content set dynamically based on the inputs.
     </p>
     <p>
-      **paginationTemplate.js** &ndash; This function combines the templates &amp; pagination logic
+      <strong>paginationTemplate.js</strong> &ndash; This function combines the templates &amp; pagination logic
         together to create the pagination feature. It takes in 2 arguments as
         input: the results array and the url parameters. It first determines
         what the current offset value is. It then renders the page number using pageNumber.js. If the length of the results array is less than or equal to seven
@@ -85,60 +85,60 @@
         next button.
     </p>
     <p>
-      **previousButtonTemplate.js** &ndash; Returns a string containing the HTML necessary to render the
+      <strong>previousButtonTemplate.js</strong> &ndash; Returns a string containing the HTML necessary to render the
         HTML for the previous page button.
     </p>
     <p>/_assets/js/templates/search/</p>
     <p>
-      **noResultsTemplate.js** &ndash; Returns a string containing HTML to display text saying there
+      <strong>noResultsTemplate.js</strong> &ndash; Returns a string containing HTML to display text saying there
         are no results.
     </p>
     <p>
-      **searchResultsTemplate.js** &ndash; Takes in a single argument of search results content. Returns
+      <strong>searchResultsTemplate.js</strong> &ndash; Takes in a single argument of search results content. Returns
         HTML that dynamically places the url of the search result while also
         finding the search term and highlighting it.
     </p>
     <p>
-      **sortedByTemplate.js** &ndash; Returns a string containing HTML to display text saying the
+      <strong>sortedByTemplate.js</strong> &ndash; Returns a string containing HTML to display text saying the
         results are sorted by relevance. Currently not used.
     </p>
     <p>
-      **textBestBetsTemplate.js** &ndash; Identical in function and design to the searchResultsTemplate.js&nbsp;but is called only if there are results from text best
+      <strong>textBestBetsTemplate.js</strong> &ndash; Identical in function and design to the searchResultsTemplate.js&nbsp;but is called only if there are results from text best
         bets.
     </p>
     <p>
-      **totalResultsTemplate.js** &ndash; Takes in the total number of search results and returns a string of
+      <strong>totalResultsTemplate.js</strong> &ndash; Takes in the total number of search results and returns a string of
         HTML.
     </p>
     <p>/_assets/js/utils/paginationLogic</p>
     <p>
-      **index.js** &ndash; the logic which determines what pagination buttons to display
+      <strong>index.js</strong> &ndash; the logic which determines what pagination buttons to display
         is handled by this file. This file contains 5 functions: firstPage, secondPageEtc, intermediatePages, secondToLastPage and lastPage. Each function takes in three arguments: the offset array value, the
         offset param value (from the URL) and the entire results array. Each of
         these functions returns true in only certain circumstances.
     </p>
     <p>
-      **firstPage** - If you are viewing the first page of results, display the first,
+      <strong>firstPage</strong> - If you are viewing the first page of results, display the first,
         second, third and fourth pagination buttons.
     </p>
     <p>
-      **secondPageEtc** - If you are viewing the second page of results, display the second,
+      <strong>secondPageEtc</strong> - If you are viewing the second page of results, display the second,
         third, and fourth pagination buttons.
       
     </p>
     <p>
-      **intermediatePages** - If you are viewing any page after page 1 or 2, or before the second to
+      <strong>intermediatePages</strong> - If you are viewing any page after page 1 or 2, or before the second to
         last and last pages, display the pagination buttons for the previous
         page, current page and next page of results.
     </p>
     <p>
-      **secondToLastPage** - If you are viewing the second-to-last page of results, display the
+      <strong>secondToLastPage</strong> - If you are viewing the second-to-last page of results, display the
         second-to-last, third-to-last and fourth-to-last pagination
         buttons.
     </p>
     <p>/_assets/js/utils/</p>
     <p>
-      **applyFocusStyling.js** - Applies focus styling to the active pagination buttons. It gets all of
+      <strong>applyFocusStyling.js</strong> - Applies focus styling to the active pagination buttons. It gets all of
         the pagination buttons from the DOM, then turns that Node list into an
         array. Then for each item in that array, it determines whether the page
         of results you are on corresponds to a pagination button. It then finds
@@ -146,7 +146,7 @@
         also sets the &ldquo;aria-current&rdquo; attribute to true.
     </p>
     <p>
-      **constants.js** - SUPER IMPORTANT! This function returns an object that contains several
+      <strong>constants.js</strong> - SUPER IMPORTANT! This function returns an object that contains several
         variables that are vital to the functioning of the search page. It
         defines the number of results, the search endpoint, the affiliate, and
         the access key. These values are pulled into the main pagination.js
@@ -154,7 +154,7 @@
         for results. &nbsp;
     </p>
     <p>
-      **createRange.js** - A simple utility function that takes in three arguments: a starting
+      <strong>createRange.js</strong> - A simple utility function that takes in three arguments: a starting
         integer, an ending integer and a step size integer. It is used to create
         an array of integers that starts at one value, ends at another and
         increases based on a step size. We use it for creating the array of
@@ -164,13 +164,13 @@
         specified by the constants.js file.
     </p>
     <p>
-      **offsetUtils.js** - Contains two functions: getOffsetParam and &nbsp;setOffsetParam. getOffsetParam grabs the current offset value from the url. If there isn&rsquo;t one,
+      <strong>offsetUtils.js</strong> - Contains two functions: getOffsetParam and &nbsp;setOffsetParam. getOffsetParam grabs the current offset value from the url. If there isn&rsquo;t one,
         it returns an empty string. setOffsetParam sets the offset value in the URL to value specified as an argument to
         the function. It then returns the new search params in the url as a
         string.
     </p>
     <p>
-      **renderSearchPage.js** - Takes a bunch of functions, and generates the actual search page,
+      <strong>renderSearchPage.js</strong> - Takes a bunch of functions, and generates the actual search page,
         including results. The first thing it does is determine if there are any
         text best bets results. If there are, then it renders those results. If
         not, it moves on and then determines if there are any web results to
@@ -213,14 +213,14 @@
       
     </p>
     <p>
-      **renderSearchResults.js** - This function takes in HTML content, and has an argument of
+      <strong>renderSearchResults.js</strong> - This function takes in HTML content, and has an argument of
         &nbsp;append with a default value of true supplied. It gets the search
         results inner HTML and appends the search results content to the
         existing inner HTML or just sets the inner HTML to the supplied search
         content.
     </p>
     <p>
-      **wrapUrls.js** - Takes in a single argument of a string. The string is expected to be a
+      <strong>wrapUrls.js</strong> - Takes in a single argument of a string. The string is expected to be a
         url, so the string is then split into an array of two string at the //
         in the url. Then we take that array and format the strings within it by
         placing &lt;wbr&gt; (word break) elements at locations suggested by the
