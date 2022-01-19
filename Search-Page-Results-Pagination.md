@@ -1,4 +1,4 @@
-<h1>Search Pagination Documentation:</h1>
+
 <p>Scripts are organized into few different folders:</p>
 <ol start="1">
   <li>_assets/js</li>
