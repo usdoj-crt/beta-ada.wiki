@@ -1,0 +1,23 @@
+Presenting the ADA site in multiple languages requires a bit of finagling and re-configuration. The relevant changes and sections will be described on this page. It's important to note that there are essentially three things to consider when adding translated content:
+1. Primary Navigation
+2. The content itself
+3. Other content that is re-used across pages
+
+We'll start with the Primary Navigation, which is defined in the `_config.yml` file. 
+
+## Primary Navigation
+
+The primary navigation is defined in the `_config.yml` file. A YAML collection starting with the key of 'primary_navigation' defines the values used for the navigation links. Each link in the primary nav is first denoted by a field of 'name'. There are then two possible values for name, each depending on the translation. The translation itself is denoted by the two-letter abbreviation for the language. At the moment, we have English (en) and Spanish (es). Additional languages will need to have their values specified here with new key-value pairs. 
+Next there is a 'url' value which specifies the location of the page to be used by the link. Note that again we use the two letter abbreviation for the language. 
+
+That's it for the primary navigation.
+
+## Translated Content
+
+The main English language content exists in the `_pages` folder. There is one subfolder /es for Spanish translation documents. Other languages should have their own subfolder. Within the Frontmatter of the document is the permalink that points to the page's location in the `/es` folder. Critically there is also a `lang` variable. The `lang` variable must correspond to the two letter abbreviation for the language the page is in. If there is no lang variable present, the assumption is that the language is English.
+
+## Translating Re-usable content
+
+Re-usable content is any content used across multiple pages. Currently, the majority of this content exists in the `_data` folder. If you go into that folder you'll note that there are subfolders named with the two letter abbreviation for the language the content is in. Any new language should have a new folder created for it. It will need a `i18n.yml` filed with the variables as the english or spanish translation documents. You can just copy over the content from one of the existing `i18n.yml` files and then replace the variable content with your new translation. 
+
+ 
