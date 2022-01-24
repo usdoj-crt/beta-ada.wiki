@@ -8,17 +8,17 @@ We'll start with the Primary Navigation, which is defined in the `_config.yml` f
 ## Primary Navigation
 
 The primary navigation is defined in the `_config.yml` file. A YAML collection starting with the key of 'primary_navigation' defines the values used for the navigation links. Each link in the primary nav is first denoted by a field of 'name'. There are then two possible values for name, each depending on the translation. The translation itself is denoted by the two-letter abbreviation for the language. At the moment, we have English (en) and Spanish (es). Additional languages will need to have their values specified here with new key-value pairs. 
-Next there is a 'url' value which specifies the location of the page to be used by the link. Note that again we use the two letter abbreviation for the language. 
+Next there is a 'url' value which specifies the location of the page to be used by the link. Note that again we use the two letter abbreviation for the language to choose which path to go to depending on translation. Since most pages are untranslated at the moment, the URLs are identical for both English and Spanish translations.
 
 That's it for the primary navigation.
 
 ## Translated Content
 
-The main English language content exists in the `_pages` folder. There is one subfolder /es for Spanish translation documents. Other languages should have their own subfolder. Within the Frontmatter of the document is the permalink that points to the page's location in the `/es` folder. Critically there is also a `lang` variable. The `lang` variable must correspond to the two letter abbreviation for the language the page is in. If there is no lang variable present, the assumption is that the language is English.
+The main English language content exists in the `_pages` folder. There is one subfolder `/es` for Spanish translation documents. Other languages should have their own subfolder. Within the Frontmatter of the document is the permalink that points to the page's location in the language's subfolder. Critically there is also a `lang` variable. The `lang` variable must correspond to the two letter abbreviation for the language the page is in. If there is no lang variable present, the assumption is that the language is English. The `lang'. variable is how our components in the `_includes` folder know what content to reference in the `_data` folder, and how to make any other necessary changes for translated content.
 
 ## Translating Re-usable content
 
-Re-usable content is any content used across multiple pages. Currently, the majority of this content exists in the `_data` folder. If you go into that folder you'll note that there are subfolders named with the two letter abbreviation for the language the content is in. Any new language should have a new folder created for it. It will need a `i18n.yml` filed with the variables as the english or spanish translation documents. You can just copy over the content from one of the existing `i18n.yml` files and then replace the variable content with your new translation. 
+Re-usable content is any content used across multiple pages. Currently, the majority of this content exists in the `_data` folder. If you go into that folder you'll note that there are subfolders named with the two letter abbreviation for the language the content is in. Any new language should have a new folder created for it. It will need a `i18n.yml` file with the same keys as the English or Spanish `i18n.yml` files. You can just copy over the content from one of the existing `i18n.yml` files and then replace the values with your new translated content.  
 
 ### How is the reusable content put into our pages by Jekyll?
 
