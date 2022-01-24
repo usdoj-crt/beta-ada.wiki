@@ -20,4 +20,15 @@ The main English language content exists in the `_pages` folder. There is one su
 
 Re-usable content is any content used across multiple pages. Currently, the majority of this content exists in the `_data` folder. If you go into that folder you'll note that there are subfolders named with the two letter abbreviation for the language the content is in. Any new language should have a new folder created for it. It will need a `i18n.yml` filed with the variables as the english or spanish translation documents. You can just copy over the content from one of the existing `i18n.yml` files and then replace the variable content with your new translation. 
 
- 
+### How is the reusable content put into our pages by Jekyll?
+
+Jekyll first looks for a `page.lang` variable, which is the variable mentioned before that needs to go into the Frontmatter of any translated page. If the `page.lang` variable does not exist, then we tell Jekyll to use `en` for English. Here's the code:
+`{% assign lang = page.lang %}
+{% if lang==nil %}{% assign lang="en" %}{% endif %}`
+
+We can now use `lang` to reference the page language. Any re-usable content that is in the `_data` directory can be referenced using the variable in the following way:
+`{{site.data[lang]['i18n']}}`
+
+The `[lang]` part allows us to dynamically set the language subfolder in the `_data` folder based on the language of the page. This allows us to choose whether we want to use the re-usable content from the `/en` or `/es` internationalization (`i18n.yml`) files. From there, it's just a matter of referencing the key that you want to take the value from. 
+
+For example, if you want to set a button to read 'English' or 'En espanol' depending on the page language, you would grab that value from the data internationalization files like so: `{{site.data[lang]["i18n"].language-toggle}}`
