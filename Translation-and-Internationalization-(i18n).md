@@ -2,6 +2,7 @@ Presenting the ADA site in multiple languages requires a bit of finagling and re
 1. Primary Navigation
 2. The content itself
 3. Other content that is re-used across pages
+4. Meta content
 
 We'll start with the Primary Navigation, which is defined in the `_config.yml` file. 
 
@@ -32,3 +33,32 @@ We can now use `lang` to reference the page language. Any re-usable content that
 The `[lang]` part allows us to dynamically set the language subfolder in the `_data` folder based on the language of the page. This allows us to choose whether we want to use the re-usable content from the `/en` or `/es` internationalization (`i18n.yml`) files. From there, it's just a matter of referencing the key that you want to take the value from. 
 
 For example, if you want to set a button to read 'English' or 'En espanol' depending on the page language, you would grab that value from the data internationalization files like so: `{{site.data[lang]["i18n"].language-toggle}}`
+
+### Meta tags specific to each language ###
+For Google and other search engines to know that your site is in a particular language, and that there are translations available, you need to set a few meta tags in the Head section of your HTML. This additional content allows Google and other search engines to provide your site to users searching in languages other than English. 
+
+To do this we need a few things:
+1. A way to reference a page and it's translation, so we can link to the alternate page
+2. A way to grab all the translations when there are more than one
+3. A way to make sure we include the languages other than the language of the current page
+
+We can accomplish this using templating and a `ref` variable in the page's frontmatter. 
+To link a page with its translation, we include a variable in both pages called `ref`, short for reference. For the 'file-a-complaint' and it's translation 'presente-una-queja' the ref values in each page are set to 'complaint'. The ref values can be anything, but they just need to be the same on a page and it's translation.
+
+Then in the `meta.html` _includes file, we first assign a `lang` variable and grab every page of the site. `{% assign lang = page.lang %}
+{% if lang==nil %}{% assign lang="en" %}{% endif %}
+{% assign pages=site.pages | where:"ref", page.ref | sort: lang %}`
+This allows us to do two things:
+1. Grab all the translations
+2. Filter those pages by the `ref` variable and by language.
+
+That's what happens further down the page:
+`  {% for page in pages %}
+    {% if page.lang!=lang and page.ref %}
+      <link rel="alternate" hreflang={{page.lang}} href={{page.url | relative}}>
+    {% endif%}
+  {% endfor %}`
+
+Here we are stepping through each of our site's pages, and only adding a link to the pages if they have a language that isn't the current page's language, and also has a `ref` value. 
+
+This creates our alternate links for SEO!
