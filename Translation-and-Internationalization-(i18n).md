@@ -71,17 +71,14 @@ On each page that has translated content we are providing users with a means to 
 Here's how we do that.
 
 The toggle component exists in the `_includes` folder and is called `toggle-language.html`. Here's the code:
-`{% assign lang = page.lang %}
-{% assign ref = page.ref %}
-{% if lang==nil %}{% assign lang="en" %}{% endif %}
-{% assign pages=site.pages | where:"ref", ref | sort: lang %}
-<div id="crt-page--langtogglebutton--wrapper" class="display-flex flex-column flex-align-end margin-bottom-2">
-{% for item in pages %}
-    {% if item.lang!=lang and item.ref!=nil and item.ref==ref %}
-    <a href={{item.url | relative_url}} id="crt-page--langtogglebutton" class="text-bold">{% if item.lang=='es' %}{{ 'En espa&ntilde;ol ''}}{% elsif item.lang=='en' %}{{ 'English' }}{% endif %}</a>
-    {% endif%}
-{% endfor %}
-</div>`
+`{% assign lang = page.lang %} {% assign ref = page.ref %}`
+`{% if lang==nil %}{% assign lang="en" %}{% endif %} {% assign pages=site.pages | where:"ref", ref | sort: lang %}`
+`<div id="crt-page--langtogglebutton--wrapper" class="display-flex flex-column flex-align-end margin-bottom-2">`
+`{% for item in pages %} {% if item.lang!=lang and item.ref!=nil and item.ref==ref %}`
+    `<a href={{item.url | relative_url}} id="crt-page--langtogglebutton" class="text-bold">{% if item.lang=='es' %}{{ 'En espa&ntilde;ol ''}}{% elsif item.lang=='en' %}{{ 'English' }}{% endif %}</a>`
+   `{% endif%}`
+`{% endfor %}`
+`</div>`
 
 This should be very reminiscent of the Meta tag code. It's conceptually the same. The main difference comes in where the link text is displayed. We are using an if statement to change the link text based on the page language. When a new translation is added, a new `elsif` condition will need to be added to this section of the code. For example, if we added a French translation:
 `{% elsif item.lang=='fr' %}{{' En Français '}}`
