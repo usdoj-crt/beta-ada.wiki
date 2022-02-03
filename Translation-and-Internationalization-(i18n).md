@@ -1,8 +1,9 @@
-Presenting the ADA site in multiple languages requires a bit of finagling and re-configuration. The relevant information will be described on this page. It's important to note that there are four things to consider when adding translated content:
+Presenting the ADA site in multiple languages requires a bit of finagling and re-configuration. The relevant information will be described on this page. It's important to note that there are five things to consider when adding translated content:
 1. Primary Navigation
 2. The content itself
 3. Other content that is re-used across pages
 4. Meta content
+5. Translation Toggle
 
 We'll start with the Primary Navigation. 
 
@@ -73,9 +74,9 @@ The toggle component exists in the `_includes` folder and is called `toggle-lang
 `{% assign lang = page.lang %}
 {% assign ref = page.ref %}
 {% if lang==nil %}{% assign lang="en" %}{% endif %}
-{% assign pages=site.pages | where:"ref", ref | sort: lang %}
+{% assign pages=site.pages | where:"ref", ref | sort: lang %}`
 
-<div id="crt-page--langtogglebutton--wrapper" class="display-flex flex-column flex-align-end margin-bottom-2">
+`<div id="crt-page--langtogglebutton--wrapper" class="display-flex flex-column flex-align-end margin-bottom-2">
 {% for item in pages %}
     {% if item.lang!=lang and item.ref!=nil and item.ref==ref %}
     <a href={{item.url | relative_url}} id="crt-page--langtogglebutton" class="text-bold">{% if item.lang=='es' %}{{ 'En espa&ntilde;ol ''}}{% elsif item.lang=='en' %}{{ 'English' }}{% endif %}</a>
