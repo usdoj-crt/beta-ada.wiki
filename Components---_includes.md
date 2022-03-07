@@ -1,1 +1,1 @@
-# Listing and descriptions of all of our components in the _includes folder. 
+## Listing and descriptions of all of our components in the _includes folder. 
