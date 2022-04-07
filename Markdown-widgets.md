@@ -34,6 +34,8 @@ Third collapsible content.
 - Replace `a-unique-id` with a unique ID. If there are multiple accordions on the same page, make sure each ID is different.
 - You must include a markdown header (any level) within each collapsible content area. The header is used as the title of the accordion panel.
 - Do not include any indentation on either the Jekyll tags or the markdown content within the tags (unless for example you are indenting a nested list).
+- You can also make the accordions multiselectable by passing in the option of 'multiselect' in the opening part of the tag:
+```{% accordion multiselect %}```. 
 
 ## Column based list
 This widget splits a typical HTML list into two columns.
