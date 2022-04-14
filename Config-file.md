@@ -12,14 +12,40 @@ Attribute | Type | What it does
 ## Primary navigation
 ```
 primary_navigation:
-  - name: Home # Title of link
-    url: "/" # Path to page
-  - name: ADA Topics
-    url: "/topics/"
-  - name: File a Complaint
-    url: "/filing-a-complaint/"
-  - name: Give Us Feedback
-    url: https://touchpoints.app.cloud.gov/touchpoints/73c5715c/submit
-    external: true # Required when link points to an external website
-    classes: display-none desktop-lg:display-block # Optionally add CSS classes to the particular link
+  - name:
+      en: Home
+      es: Página principal
+    url:
+      en: "/"
+      es: "/"
+  - name:
+      en: Topics
+      es: Temas
+    url:
+      en: "/topics/"
+      es: "/topics/"
+  - name:
+      en: Laws & Regulations
+      es: Leyes y reglamentos
+    url:
+      en: "/law-and-regs/"
+      es: "/law-and-regs/"
+  - name:
+      en: File a Complaint
+      es: Presente una queja
+    url:
+      en: "/file-a-complaint/"
+      es: "/es/presente-una-queja/"
+  - name:
+      en: Cases
+      es: Casos
+    url:
+      en: "/cases/"
+      es: "/cases/"
+  - name:
+      en: Give Us Feedback
+      es: Denos su opinión
+    url:
+      en: "/feedback/"
+      es: "/feedback/"
 ```
