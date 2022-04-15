@@ -20,7 +20,7 @@ All of the following steps occur in the command line of the terminal. Do not typ
  
 4. Add chruby to your .zshrc or .bashrc file:
  
-```% source /opt/homebrew/opt/chruby/share/chruby/chruby.sh```
+```% source /usr/local/share/chruby/chruby.sh```
  
 5. Restart your terminal.
  
@@ -36,6 +36,6 @@ All of the following steps occur in the command line of the terminal. Do not typ
 ```% npm run build```
 
 
-Occasionally you'll need to point to the correct version of the Ruby, to do so type the following into the command line:
+Occasionally you'll need to point to the correct version of the Ruby. You'll know when because ```bundler``` will break and throw an error. To do so type the following into the command line:
 ```chruby ruby-2.7.4```
 You can replace the 2.7.4 with whatever version you want to use.
