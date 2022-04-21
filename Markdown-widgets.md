@@ -93,12 +93,16 @@ When redirecting to an external, non-government website, DOJ requires a disclaim
 ## Open/close all accordion elements toggle button
 
 The expand accordions toggle button opens and closes all of the available accordions (both USWDS accordion elements and native HTML details elements) on a page. A few things need to be in place for it to work.
-1. The `expand-accordions-wrapper.html` must be placed on the page. The expectation is that it will contain a title. So it must be called as follows on the page: 
+- The `expand-accordions-wrapper.html` must be placed on the page. The expectation is that it will contain a title. So it must be called as follows on the page: 
 ```{% include expand-accordions-wrapper.html expand-heading="This is your heading title" %}```
-2. Any accordions or details markdown widgets must have an 'expandable' tag added to them to work:
-```{% accordion expandable %}
+- Any accordions or details markdown widgets must have an 'expandable' tag added to them to work:
 
-{% details Title 2 expandable %}```
+```
+{% accordion expandable %}
+{% details Title 2 expandable %}
+```
+
 The details elements must have a title as the second argument and the expandable tag as the final argument. 
-3. Note that the `expandable` argument must be added to the accordion markdown widget, not the collapsible markdown widget. 
-4. Note that if you have multiple details elements on the page and if you want all to be expandable, you need to add `expandable` to every widget. 
+
+- Note that the `expandable` argument must be added to the accordion markdown widget, not the collapsible markdown widget. 
+- Note that if you have multiple details elements on the page and if you want all to be expandable, you need to add `expandable` to every widget. 
