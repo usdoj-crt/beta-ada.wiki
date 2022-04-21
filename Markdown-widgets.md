@@ -87,3 +87,16 @@ When redirecting to an external, non-government website, DOJ requires a disclaim
   >Disabled And Here photo collection</a
 >
 ```
+***
+
+
+## Open/close all accordion elements toggle button
+
+The expand accordions toggle button opens and closes all of the available accordions (both USWDS accordion elements and native HTML details elements) on a page. A few things need to be in place for it to work.
+1. The `expand-accordions-wrapper.html` must be placed on the page. The expectation is that it will contain a title. So it must be called as follows on the page: 
+`{% include expand-accordions-wrapper.html expand-heading="This is your heading title" %}`
+2. Any accordions or details elements must have an 'expandable' tag added to them to work:
+`{% accordion expandable %}`
+`{% details Title 2 expandable %}`
+The details elements must have a title as the second argument and the expandable tag as the final element. 
+3. That's it!
