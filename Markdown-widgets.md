@@ -5,6 +5,7 @@ The beta.ada.gov website uses several types of markdown based widgets, allowing 
 - [Details expandable box](#details-expandable-box)
 - [External link disclaimer popup](#external-link-disclaimer-popup)
 - [Icon based list](#icon-based-list)
+- [Accordion Toggle button](#openclose-all-accordion-elements-toggle-button)
 
 ***
 
