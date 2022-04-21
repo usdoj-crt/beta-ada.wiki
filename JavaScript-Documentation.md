@@ -269,3 +269,5 @@ As new features are being built, we intend to document their composition and fun
   suggested by the Chicago Manual of Style. We then join those two strings
   together, with a &ldquo;//&lt;wbr&gt;&rdquo;.
 </p>
+
+***
