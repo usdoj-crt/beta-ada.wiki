@@ -49,3 +49,4 @@ To include the component anywhere in the page, place the following code in your 
 ```
 {% include download-pdf.html filename="filename.pdf" title="Title of the pdf"  %}
 ```
+Note: the 'button' only displays as a button if the title is less than 15 characters. If it is greater than 15 characters, then it displays as a hyperlink.
