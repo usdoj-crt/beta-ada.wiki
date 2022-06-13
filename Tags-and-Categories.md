@@ -68,14 +68,13 @@ b.	It makes sense to delete it from the front matter of pages itâ€™s on, but itâ
 -	eligibility criteria
 -	employment
 -	healthcare
--	hiring 
 -	intro
 -	mobility devices
 -	parking
 -	service animals
 -	title ii
 -	title iii
--	web guidance
+-	web access
 
 
 
