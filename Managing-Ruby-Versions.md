@@ -1,6 +1,20 @@
 As of 4/14/2022 Ruby version 2.6 is no longer supported. It will not receive any security updates, nor any updates going forward.
 
-To fix this, you'll need to update your Ruby version.
+To fix this, you'll need to update your Ruby version. This needs to happen in two places: locally, and on Federalist.
+
+## Updating the Federalist Ruby version
+
+- Linter.yml update: You need to change the Ruby version in line 45 of the linter.yml file, which runs all of our linters via Github SuperLinter. It's in /.github/workflows/linter.yml
+
+- a11y.yml update: You need to update line 15. It's in /.github/workflows/a11y.yml
+
+- .ruby-version - update this file.
+
+- Gemfile - update line 2
+
+- After updating the Gemfile you'll need to reinstall all of the Ruby dependencies, so run `bundle install` in the command line
+
+## Local install
 
 The thing to do is install some extra software via homebrew to install and select the correct version of Ruby. The safest Ruby version to work with is 2.7.4.
 
