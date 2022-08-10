@@ -6,7 +6,7 @@ Attribute | Type | What it does
 --- | --- | ---
 `title` | String | Global title which follows the page title on all pages across the site
 `description` | String | Description used for landing page, as well as a fallback for when a description is not provided for a page
-`primary_navigation` | Array | Defines the link that appear in the global/mobile navigation menu (see below for additional detail)
+`primary_navigation` | Array | Defines the link that appear in the global/mobile navigation menu (see below for additional detail). There are both short and long titles with the short titles appearing on smaller screen widths than the long titles. 
 `beta` | Boolean | _(optional)_ Set to `true` to show the beta banner across the top of all pages on the site
 
 ## Primary navigation
@@ -14,38 +14,37 @@ Attribute | Type | What it does
 primary_navigation:
   - name:
       en: Home
+      en-short: Home
       es: Página principal
     url:
       en: "/"
       es: "/"
   - name:
-      en: Topics
-      es: Temas
+      en: Explore Featured Topics
+      en-short: Explore Topics
+      es: Explore Featured Topics
     url:
       en: "/topics/"
       es: "/topics/"
   - name:
-      en: Laws & Regulations
-      es: Leyes y reglamentos
+      en: Review Laws, Regulations & Standards
+      en-short: Review Laws & Regulations
+      es: Review Laws, Regulations & Standards
     url:
       en: "/law-and-regs/"
       es: "/law-and-regs/"
   - name:
+      en: View Guidance & Resource Materials
+      en-short: View Resources
+      es: View Guidance & Resource Materials
+    url:
+      en: "/resources/"
+      es: "/resources/"
+  - name:
       en: File a Complaint
+      en-short: File a Complaint
       es: Presente una queja
     url:
       en: "/file-a-complaint/"
       es: "/es/presente-una-queja/"
-  - name:
-      en: Cases
-      es: Casos
-    url:
-      en: "/cases/"
-      es: "/cases/"
-  - name:
-      en: Give Us Feedback
-      es: Denos su opinión
-    url:
-      en: "/feedback/"
-      es: "/feedback/"
 ```
