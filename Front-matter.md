@@ -10,8 +10,8 @@ Attribute | Type | What it does
 `sidenav` | Boolean | _(optional)_ Set to `true` by default, setting to `false` will hide the side navigation
 `lead` | String | _(optional)_ Large text that renders below the `<H1 />`
 `short_title` | String| _(optional)_ Set if you want the side navigation title to differ from the page `title`
-`published` | Boolean| _(optional)_ Set to `false` to prevent the page from being published
-`disclaimer` | Boolean| _(optional)_ Set to `true` to show disclaimer about content being in beta
+`published` | Boolean| _(optional)_ Set to `false` to prevent the page from being published. Format: YYYY-MM-DD HH:MM:SS
+`disclaimer` | Boolean| _(optional)_ Set to `true` to show disclaimer about content being in beta. Format: YYYY-MM-DD HH:MM:SS
 `print` | Boolean | _(optional)_ Set to `true` to show the print page button
 `lang` | String | _(optional unless there is a translation)_ Set to the two letter abbreviation for the language the page is in
 `news-item` | Boolean | _(optional)_ Set to true if you want the page to display on the Homepage news section
@@ -21,6 +21,7 @@ Attribute | Type | What it does
 `tags` | Array | _(optional)_ A list of string values that associate the page with other pages
 `related-content` | Boolean | Set to true if you want the related content box to appear on the page. The related content box will reference the listed tags.
 `ref` | String | _(optional unless there is a translation)_ Set this to a common string that will be referenced by pages that are translations of this page. 
+`back-to-top` | Boolean | _(optional)_ Set to true if you want to enable a back to top button on mobile and tablet screens. Only necessary for very long pages.
 
 If the page has a card associated with it (such as topics), the following should be added to the front matter, substituting with the appropriate values:
 
