@@ -22,6 +22,7 @@ Attribute | Type | What it does
 `related-content` | Boolean | Set to true if you want the related content box to appear on the page. The related content box will reference the listed tags.
 `ref` | String | _(optional unless there is a translation)_ Set this to a common string that will be referenced by pages that are translations of this page. 
 `back-to-top` | Boolean | _(optional)_ Set to true if you want to enable a back to top button on mobile and tablet screens. Only necessary for very long pages.
+`subnavigation` | Boolean | _(optional)_ Set to true if you want to enable nested navigation in the page side navigation. Use on long pages only.
 
 If the page has a card associated with it (such as topics), the following should be added to the front matter, substituting with the appropriate values:
 
