@@ -5,7 +5,8 @@ The beta.ada.gov website uses several types of markdown based widgets, allowing 
 - [Details expandable box](#details-expandable-box)
 - [External link disclaimer popup](#external-link-disclaimer-popup)
 - [Icon based list](#icon-based-list)
-- [Accordion Toggle button](#openclose-all-accordion-elements-toggle-button)
+- [Accordion/Details Toggle button](#openclose-all-accordion-elements-toggle-button)
+- [Figure & Figcaption](#figure-and-figcaption)
 
 ***
 
@@ -110,3 +111,25 @@ The details elements must have a title as the second argument and the expandable
 
 - Note that the `expandable` argument must be added to the accordion markdown widget, not the collapsible markdown widget. 
 - Note that if you have multiple details elements on the page and if you want all to be expandable, you need to add `expandable` to every widget. 
+
+***
+
+## Figure and Figcaption
+
+The Figure and Figcaption markdown widgets work in tandem to generate [HTML Figures](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/figure). Note that neither of these widgets are dependent on the other, and both can be used separately. 
+
+There is one required input to the Figure widget, and that is a title. The title text must be present, and it is also how the Figure generates an ID for itself. 
+
+Typical syntax:
+
+```
+{% figure The Title of Your Figure %}
+You can put an image in here, or anything really!
+
+{% figcaption %}
+Some text describing the figure!
+{% endfigcaption %}
+
+{% endfigure %}
+```
+ 
