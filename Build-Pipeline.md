@@ -21,6 +21,17 @@ Fields:
 * output - This is what we're building. As such, you need to specify where you want the file to go, and what you want it to be called. The `path` key defines where we put the file, and the `filename` key specifies what we want to call the output file.
 * module - This is where we define our "loaders", which allow webpack to understand file types other than JSON or JavaScript files. I hear you, if all our files are JS files, and Webpack already understands them, then why do we need this? Great question! If you look closely you'll notice that there are `test`, `use` and `exclude` fields in a `rules` object. To use Babel to transpile our JavaScript, we need to tell Webpack to do this. So, we `test` a file to see if it's a JS file (ends in .js) and if it does we `use` Babel to transpile it. We `exclude` any files ending in .js that are found in the `node_modules` directory, because they are 3rd party scripts.
 
+## webpack.sass.js
+Fields:
+- Mode: Production unless an environment variable is passed in via the command line
+- devtool: Generates source maps for the CSS.
+- entry: Locates the Sass file we want to build our CSS from.
+- Output: Tells webpack where and what to call our output file. Sass and CSS loader initally create a js file, which is listed here.
+- Module: In here we define our rules.
+- Rules: 
+    - We define our filetypes we want to pull in, we want to capture our Sass files and any images that may be referenced by them. 
+    - The 'use' array then defines what loaders will process the Sass files. The first loader to be run is listed last, so our order of operations is: sass-loader -> css-loader -> Mini Extract CSS plugin. 
+
 ## babel.config.json
 [What is Babel?](https://babeljs.io/docs/en/) It's a compiler that we are using to make our JS code backwards compatible. We have it configured to use the `preset-env` which means that Babel will respect the browser version constraints that are defined in the `.browserslistrc` file. You can read more about this [here](https://babeljs.io/docs/en/babel-preset-env#docsNav). I've also specified the version of `core-js` in the configuration file because Babel makes assumptions about what version to use otherwise. `core-js` handles all of the polyfills for newer JS capabilities.
 
