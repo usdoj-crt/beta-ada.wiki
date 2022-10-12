@@ -7,6 +7,7 @@ The beta.ada.gov website uses several types of markdown based widgets, allowing 
 - [Icon based list](#icon-based-list)
 - [Accordion/Details Toggle button](#openclose-all-accordion-elements-toggle-button)
 - [Figure & Figcaption](#figure-and-figcaption)
+- [Footnotes](#footnotes)
 
 ***
 
@@ -132,4 +133,8 @@ Some text describing the figure!
 
 {% endfigure %}
 ```
- 
+
+***
+
+## Footnotes
+
