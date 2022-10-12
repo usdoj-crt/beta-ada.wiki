@@ -3,6 +3,7 @@ Welcome to the beta-ada wiki!
 Pages:
 
 - [Adding a New Page](https://github.com/usdoj-crt/beta-ada/wiki/Adding-a-new-page)
+- [Build Pipeline](https://github.com/usdoj-crt/beta-ada/wiki/Build-Pipeline)
 - [Jekyll Components](https://github.com/usdoj-crt/beta-ada/wiki/Components)
 - [Config File](https://github.com/usdoj-crt/beta-ada/wiki/Config-file)
 - [Front Matter](https://github.com/usdoj-crt/beta-ada/wiki/Front-matter)
