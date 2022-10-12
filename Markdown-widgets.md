@@ -156,7 +156,7 @@ Note the number provided to the ```{% fn %}``` must be the same as the number pr
 In text footnote:
 
 ```
-The ADA applies to all parts of employment, including how an employer selects, tests, or promotes employees. An employer who chooses to use a hiring technology must ensure that its use does not cause unlawful discrimination on the basis of disability. {% fn 1 %}
+The ADA applies to all parts of employment, including how an employer selects, tests, or promotes employees. {% fn 1 %}
 ```
 
 Explanatory text at the bottom of the page:
@@ -164,24 +164,6 @@ Explanatory text at the bottom of the page:
 {% footnotes %}
 {% fnbody 1 %}
 <i>See</i> 42 U.S.C. &sect; 12112; 29 C.F.R. &sect; 1630.4.
-{% endfnbody %}
-{% fnbody 2 %}
-<i>See</i> 42 U.S.C. &sect; 12112; 29 C.F.R. &sect;&sect; 1630.4, 1630.6.
-{% endfnbody %}
-{% fnbody 3 %}
-<i>See</i> 42 U.S.C. &sect; 12112(a), (b)(2), (b)(5), (b)(6); 29 C.F.R. &sect;&sect; 1630.4, 1630.6, 1630.9, 1630.10.
-{% endfnbody %}
-{% fnbody 4 %}
-<i>See</i> 42 U.S.C. &sect; 12112(b)(5), (b)(7); 29 C.F.R. &sect;&sect; 1630.9, 1630.11.
-{% endfnbody %}
-{% fnbody 5 %}
-<i>See</i> 42 U.S.C. &sect; 12112(d); 29 C.F.R. &sect; 1630.14.
-{% endfnbody %}
-{% fnbody 6 %}
-<i>See</i> 42 U.S.C. &sect; 12112(b)(5); 29 C.F.R. &sect; 1630.9.
-{% endfnbody %}
-{% fnbody 7 %}
-Existing technical standards provide helpful guidance concerning how to ensure the accessibility of website features. These include the Web Content Accessibility Guidelines (WCAG) and the Section 508 Standards, which the federal government uses for its own websites.  [More information is in this guidance document.](https://beta.ada.gov/web-guidance/) The employer and the individual with a disability should engage in an informal process to clarify the applicant’s needs and to identify a reasonable accommodation.
 {% endfnbody %}
 {% endfootnotes %}
 ```
