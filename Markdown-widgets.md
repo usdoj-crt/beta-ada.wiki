@@ -138,3 +138,15 @@ Some text describing the figure!
 
 ## Footnotes
 
+To add footnotes to your markdown page, use the footnotes markdown widget. To do so list the text you want as the inline number as such:
+```{% fn text-you-want-as-superscript %}```
+This will then link to a separate part of the page that includes the text that explains the footnote. You create that content in the following manner:
+```
+{% footnotes %}
+{% fnbody text-you-wrote-as-superscript %}
+Explanantion content.
+{% endfnbody %}
+{% endfootnotes %} 
+```
+
+
