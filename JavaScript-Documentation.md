@@ -1,38 +1,3 @@
-# JS Build Pipeline
-
-As of March 2022 we have implemented Webpack and Babel for our JS build pipeline for JavaScript related to the Search Pagination. The motivation for this decision is highlight in this [Architectural Decision Record](https://github.com/usdoj-crt/beta-ada/blob/main/docs/webpack-babel-decision-record.md) and won't be repeated here. Instead, I'm going to describe and explain the Webpack and Babel configuration.
-
-1. webpack.config.js - Describes the webpack configuration that builds our JS code package. You specify the input files, the output file name and location and which 'loader' to use (Babel in this case).
-2. babel.config.json - Tells the Babel compiler what polyfills other packages to use. This can be helpful if you want to write super experimental JS, but we don't so we're using pretty bog-standard settings.
-3. .browserslistrc - Tells Babel what browsers to aim for when transpiling. Refers to the caniuse browser feature availability database.
-4. package.json - There are some new scripts that allow us to run our new JS build process. 
-
-In plain language:
-
-Webpack takes our JavaScript and bundles it. It takes a bunch of files and smooshes them into one file, and uses Babel to convert the JS syntax we use from modern ES6+ syntax to older versions that are compatible with browsers we define in the .browserslistrc file.
-
-## webpack.config.js
-Fields:
-* mode - Either production or development. Setting this value to production enables some additional optimizations that don't happen in development. The value is set to development unless an environment variable is passed in when the script is called. This indeed happens in the package.json [Read more here:](https://webpack.js.org/configuration/mode)
-* entry - This is the input, the files we want to bundle and transpile. Right now, we are only using one file. As such, this input value is just the single item, if we wanted to specify multiple inputs, you would do so using an array of items, like so: `['./_assets/js/pagination.js', './assets/js/main.js']`
-* output - This is what we're building. As such, you need to specify where you want the file to go, and what you want it to be called. The `path` key defines where we put the file, and the `filename` key specifies what we want to call the output file.
-* module - This is where we define our "loaders", which allow webpack to understand file types other than JSON or JavaScript files. I hear you, if all our files are JS files, and Webpack already understands them, then why do we need this? Great question! If you look closely you'll notice that there are `test`, `use` and `exclude` fields in a `rules` object. To use Babel to transpile our JavaScript, we need to tell Webpack to do this. So, we `test` a file to see if it's a JS file (ends in .js) and if it does we `use` Babel to transpile it. We `exclude` any files ending in .js that are found in the `node_modules` directory, because they are 3rd party scripts.
-
-## babel.config.json
-[What is Babel?](https://babeljs.io/docs/en/) It's a compiler that we are using to make our JS code backwards compatible. We have it configured to use the `preset-env` which means that Babel will respect the browser version constraints that are defined in the `.browserslistrc` file. You can read more about this [here](https://babeljs.io/docs/en/babel-preset-env#docsNav). I've also specified the version of `core-js` in the configuration file because Babel makes assumptions about what version to use otherwise. `core-js` handles all of the polyfills for newer JS capabilities.
-
-## .browserslistrc
-This file defines just how backwards compatible Babel will be. The fields are taken from the (CRT Portal's .browserslistrc file)[https://github.com/usdoj-crt/crt-portal/blob/develop/.browserslistrc] with the exception of IE11. IE11 is now considered a security risk, so no need supporting that.
-
-## package.json
-A new script has been added called `build:js`. `build:js` does a few things:
-* It sets an environmental variable to production so Webpack uses more optimizations during build. 
-* It also calls Webpack and watches the progress of the build. 
-
-Another script has been added called `start:js`. `start:js` is very similar to `build:js` except that it does not set the build mode to production. It does build the JS using Webpack and Babel, and prints the build progress to the command line. It also creates a small dev server that allows webpack to monitor for any changes to the JS files associated with the entry module. If there are changes a rebuild will be triggered.   
-
-***
-
 As new features are being built, we intend to document their composition and functionality here. 
 
 # Search Pagination
