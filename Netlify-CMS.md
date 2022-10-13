@@ -178,3 +178,16 @@ The media assets section is pretty straightforward. It allows you to upload, dow
 ***
 
 ### Configuration
+
+The configuration settings for Netlify CMS are located in /admin/config.yml
+
+You don't want to touch any of the values unless you really need to. In most cases you'll need to add new fields to pages when they are added or changed. To do this you'll need to edit the specific values for the page(s) you want to change. These settings are in the 'Collections' array. 
+
+- Each Collection has a 'name', a 'label' and a 'files' array associated with it. 
+- The 'files' array lists all of the pages associated with that collection. 
+
+Within each page file, there are 'name', 'label', 'file' and 'fields'. 
+
+- 'Fields' are the editable sections of each page. This is how you can edit front matter or body content in a page.
+  - Each 'Filed' must be associated with a [Netlify CMS Widget](https://www.netlifycms.org/docs/widgets/).
+- 'File' points to the location of the page you are editing. 
