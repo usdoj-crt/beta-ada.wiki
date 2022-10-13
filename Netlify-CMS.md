@@ -61,7 +61,7 @@ The editing pane allows you to change all of the fields in the front matter of t
 
 Each field is labelled, and those that are required are marked as such.
 
-The page content is editable either via a Rich Text editor, or if you are comfortable, via Markdown. You can toggle between Rich Text and Markdown using the purple toggle switch In the upper right hand corner.
+The body content is editable either via a Rich Text editor, or if you are comfortable, via Markdown. You can toggle between Rich Text and Markdown using the purple toggle switch In the upper right hand corner.
 
 ![Screenshot 2022-10-13 at 11-38-04 Beta-ADA Content Manager](https://user-images.githubusercontent.com/14644234/195642197-f9254e53-7585-42d8-a33e-c62ab711b2c0.png)
 
@@ -72,6 +72,43 @@ Netlify generates a bare-bones preview of the page in the right hand side of the
 You can also hide the preview by clicking on the eye icon on the right-hand side of the page. 
 
 ![Screenshot 2022-10-13 at 11-38-11 Beta-ADA Content Manager](https://user-images.githubusercontent.com/14644234/195642247-8552bd87-29d4-4cab-9e9b-6bc6fcb3e138.png)
+
+***
+
+### Workflow Section
+
+The workflow section allows content authors/editors to control the approval process of their edits. 
+
+When you either create a new page or edit an existing one, once your changes are saved, you'll see them here.
+
+![Screenshot 2022-10-13 at 11-46-15 Beta-ADA Content Manager](https://user-images.githubusercontent.com/14644234/195646119-0dd29797-f56b-4236-a36d-82181efa523c.png)
+
+Any new changes will be listed in the 'Drafts' section. 
+
+![Screenshot 2022-10-13 at 11-47-48 Beta-ADA Content Manager](https://user-images.githubusercontent.com/14644234/195646234-d8e1e3f7-dd12-4068-9848-d2db9f4a79f0.png)
+
+When you create these changes, a new pull request will be created on Github:
+
+![Screenshot 2022-10-13 at 11-47-57 usdoj-crt_beta-ada ADA gov beta site](https://user-images.githubusercontent.com/14644234/195646388-752de424-9a88-4406-a918-6aa538665e49.png)
+
+A label will be added to the Pull Request indicating it's status in the workflow.
+
+Once the changes are ready for review, you can drag the box from the Drafts column to the In Review column. The pull request on Github will be updated appropriately. 
+
+![Screenshot 2022-10-13 at 11-48-14 Beta-ADA Content Manager](https://user-images.githubusercontent.com/14644234/195646675-b1042fe0-9382-451c-90f5-dcbbd20fbbac.png)
+
+![Screenshot 2022-10-13 at 11-48-27 Pull requests · usdoj-crt_beta-ada](https://user-images.githubusercontent.com/14644234/195646708-5200eb7a-6331-443f-905b-7519ee41b51c.png)
+
+Once review is complete, you can then move the item from the In Review Column to the Ready column. 
+
+![Screenshot 2022-10-13 at 12-00-34 Beta-ADA Content Manager](https://user-images.githubusercontent.com/14644234/195647521-487ef999-a247-4f87-937e-3e525bc71f45.png)
+
+![Screenshot 2022-10-13 at 11-49-04 Pull requests · usdoj-crt_beta-ada](https://user-images.githubusercontent.com/14644234/195646887-a6d2a7f6-9885-4fb3-bde5-17e0579a1730.png)
+
+You can also change the Workflow status from within the Content Editor screen. Simply click the Status drop down selector and change the status there.
+
+<img width="967" alt="Screen Shot 2022-10-13 at 12 01 15 PM" src="https://user-images.githubusercontent.com/14644234/195647701-8c25977b-db07-4858-90ce-79dd2325a2e3.png">
+
 
 ***
 
