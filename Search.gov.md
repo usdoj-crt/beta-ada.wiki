@@ -8,6 +8,8 @@ Handle: justice-ada-beta
 ID: 8613
 ```
 
+**Note** the Search.gov configuration values used to be stored in the _config.yml file. They have since been moved to the /_assets/js/utils/constants.js file. There you can update the number of results and other appropriate search values.
+
 ## Helpful links
 
 - Admin interface: https://search.usa.gov/sites/8613
