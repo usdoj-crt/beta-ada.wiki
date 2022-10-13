@@ -2,11 +2,44 @@ Netlify CMS is the Content Management System we use to update and edit page cont
 
 It is highly configurable, and any page we add can be edited in the CMS. An important thing to note is that even though Netlify CMS is extremely flexible, the developer on the team is responsible for ensuring that the front matter fields and content that need to be editable are present in the configuration file.
 
-[Content Editor documentation](#contenteditor)
+Quick Refs:
+
+[How to create a new page](#howtocreateanewpage)
+[How to change the workflow status of a page](#howtochangetheworkflowstatusofapage)
+[How to edit a page's body content](#howtoeditapagesbodycontent)
+[How to edit a page's front matter](#howtoeditapagesfrontmatter)
+
+Long Form Docs:
+
+[Content Editor documentation](#contentssection)
 
 [Developer/Configuration documentation](#configuration)
 
 [Netlify CMS Documentation (external)](https://www.netlifycms.org/docs/intro/)
+
+***
+
+### How to create a new page
+
+There are a few ways to create a new page:
+
+1. Quick Add: in the header of the page, click the 'Quick Add' button on the right hand side of the screen. The button will provide a drop down of all of the sections that you can add a page to. Select one and begin editing!
+
+<img width="185" alt="Screen Shot 2022-10-13 at 12 25 43 PM" src="https://user-images.githubusercontent.com/14644234/195652693-c9174c44-52c2-4ab3-917e-a6447e0feae6.png">
+
+2. New * button: In the Content Section of the site, once you have selected a collection that you want to work within, you can click the black New * button. The asterisk is the name of the collection you happen to have selected. This will create a new page for you to edit.
+
+<img width="713" alt="Screen Shot 2022-10-13 at 12 25 59 PM" src="https://user-images.githubusercontent.com/14644234/195652739-d929e99e-4d7f-40bf-aa5a-7bfc1ee102d9.png">
+
+3. New Post button: On the Workflow page, you can click the 'New Post' button get a drop down selector for all of the available collections. Select the collection you want to add a page to.
+
+<img width="225" alt="Screen Shot 2022-10-13 at 12 25 50 PM" src="https://user-images.githubusercontent.com/14644234/195652779-e6098e43-f001-4abb-b925-8cfcc8553c8e.png">
+
+### How to change the workflow status of a page
+
+### How to edit a page's body content
+
+### How to edit a page's front matter
 
 ***
 
