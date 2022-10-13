@@ -60,6 +60,8 @@ a.	By this I mean you can leave a tag in a page’s frontmatter, but it the tag 
 b.	It makes sense to delete it from the front matter of pages it’s on, but it’s not critical.
 
 **Current list of tags:**
+
+```{yml}
   - artificial intelligence
   - child care
   - effective communication
@@ -71,7 +73,7 @@ b.	It makes sense to delete it from the front matter of pages it’s on, but it�
   - title ii
   - title iii
   - web access
-
+```
 ```liquid
 {% for tag in site.tags %}
   <h3>{{ tag[0] }}</h3>
