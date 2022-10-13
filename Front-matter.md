@@ -23,6 +23,8 @@ Attribute | Type | What it does
 `ref` | String | _(optional unless there is a translation)_ Set this to a common string that will be referenced by pages that are translations of this page. 
 `back-to-top` | Boolean | _(optional)_ Set to true if you want to enable a back to top button on mobile and tablet screens. Only necessary for very long pages.
 `subnavigation` | Boolean | _(optional)_ Set to true if you want to enable nested navigation in the page side navigation. Use on long pages only.
+`redirect_from` | String | _(optional)_ Lets say you move a page to a new location within the pages directory, you can list the old location in this front matter field on the new page so that the Jekyll Redirects plugin will direct people to the new page if they use the old URL.
+`redirect_to` | String | _(optional)_ Use this for directing users to external URLs from internal urls. This is a client side redirect. 
 
 If the page has a card associated with it (such as topics), the following should be added to the front matter, substituting with the appropriate values:
 
