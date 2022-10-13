@@ -101,9 +101,9 @@ Once the changes are ready for review, you can drag the box from the Drafts colu
 
 Once review is complete, you can then move the item from the In Review Column to the Ready column. 
 
-![Screenshot 2022-10-13 at 12-00-34 Beta-ADA Content Manager](https://user-images.githubusercontent.com/14644234/195647521-487ef999-a247-4f87-937e-3e525bc71f45.png)
+![Screenshot 2022-10-13 at 12-04-28 Beta-ADA Content Manager](https://user-images.githubusercontent.com/14644234/195649578-b11d1444-c3b3-41f0-bc5f-b86c6b3a1959.png)
 
-![Screenshot 2022-10-13 at 11-49-04 Pull requests · usdoj-crt_beta-ada](https://user-images.githubusercontent.com/14644234/195646887-a6d2a7f6-9885-4fb3-bde5-17e0579a1730.png)
+![Screenshot 2022-10-13 at 11-49-04 Pull requests · usdoj-crt_beta-ada](https://user-images.githubusercontent.com/14644234/195649644-d407bc48-47a2-4814-820d-f3300501652a.png)
 
 You can also change the Workflow status from within the Content Editor screen. Simply click the Status drop down selector and change the status there.
 
