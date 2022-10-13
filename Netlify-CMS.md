@@ -49,7 +49,17 @@ There are three sections in the Content Editor: the header, the editing pane and
 
 #### Header
 
+The header lets you know if the changes you've made have been saved, if not, if offers you the ability to save them via a 'Save' button. It also lets you change where the in the workflow process the document is. 
+
+![Screenshot 2022-10-13 at 10-53-56 Beta-ADA Content Manager](https://user-images.githubusercontent.com/14644234/195640901-317ef4ac-b0f6-4fee-a1aa-de03b16e34e9.png)
+
 #### Editing Pane
+
+The editing pane allows you to change all of the fields in the front matter of the page along with the content on the page itself. 
+
+![Screenshot 2022-10-13 at 10-54-18 Beta-ADA Content Manager](https://user-images.githubusercontent.com/14644234/195641040-2f82d03f-682b-4a93-adf3-ca8486d10293.png)
+
+Each field is labelled, and those that are required are marked as such.
 
 #### Preview Pane
 
