@@ -27,7 +27,23 @@ We will now step through each page section in detail.
 
 ![Screenshot 2022-10-13 at 10-15-16 Beta-ADA Content Manager](https://user-images.githubusercontent.com/14644234/195621818-f0a17491-cd01-4cb9-a94c-1cb06825464d.png)
 
-The Header stays consistent across each of the page sections. 
+The Header stays consistent across each of the page sections. It allows you to access the three main sections of the CMS: Content, Workflow and Media. 
+
+Content allows you to edit the content on any page we have on the site.
+Workflow allows content publishers to track the state of any particular change, from draft to review to published.
+Media allows users to upload and other media to the site as well as download any media content you would like.
+
+##### Collections
+
+![Screenshot 2022-10-13 at 10-15-26 Beta-ADA Content Manager](https://user-images.githubusercontent.com/14644234/195627427-0195d793-7734-4ec9-b6cf-f49a20039540.png)
+ 
+On the Content page you will see a box on the left-hand side of the screen titled "Collections". All of our site pages are grouped into collections. These collections correspond to different sections on the site, and are grouped thematically. The Pages collection is for any top-level page that is otherwise ungrouped. Clicking on one of the collections will open it in the CMS and you will be able to select an individual page to edit.
+
+##### Individual Pages section
+
+![Screenshot 2022-10-13 at 10-15-34 Beta-ADA Content Manager](https://user-images.githubusercontent.com/14644234/195627897-a8a744d9-9137-45fb-811f-482dc8641d8d.png)
+
+Here you can select the exact page you would like to edit. Clicking on any particular page name will open it in the Editor window.
 
 
 ***
