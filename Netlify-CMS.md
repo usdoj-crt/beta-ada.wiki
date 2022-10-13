@@ -14,7 +14,11 @@ Quick Refs:
 
 Long Form Docs:
 
-[Content Editor documentation](#contents-section)
+[Content Editor documentation](#content-editor)
+
+[Workflow Section](#workflow-section)
+
+[Media Assets](#media-assets)
 
 [Developer/Configuration documentation](#configuration)
 
