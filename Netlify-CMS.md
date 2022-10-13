@@ -4,10 +4,13 @@ It is highly configurable, and any page we add can be edited in the CMS. An impo
 
 Quick Refs:
 
-[How to create a new page](#howtocreateanewpage)
-[How to change the workflow status of a page](#howtochangetheworkflowstatusofapage)
-[How to edit a page's body content](#howtoeditapagesbodycontent)
-[How to edit a page's front matter](#howtoeditapagesfrontmatter)
+[How to create a new page](#how-to-create-a-new-page)
+
+[How to change the workflow status of a page](#how-to-change-the-workflow-status-of-a-page)
+
+[How to edit a page's body content](#how-to-edit-a-pages-body-content)
+
+[How to edit a page's front matter](#how-to-edit-a-pages-front-matter)
 
 Long Form Docs:
 
@@ -37,9 +40,27 @@ There are a few ways to create a new page:
 
 ### How to change the workflow status of a page
 
+You can change the workflow status of a page either when editing the page itself, or by navigating to the Workflow section of the CMS. 
+
+To change the workflow state while editing the page, simply click the Status dropdown button in the page header and select the new state you'd like to move to.
+
+<img width="914" alt="Screen Shot 2022-10-13 at 12 31 21 PM" src="https://user-images.githubusercontent.com/14644234/195654298-efe1740f-b54e-41fb-be8c-97c1146303f6.png">
+
+You can also change the workflow status of a page in the Workflow section. Simply drag the box representing your changes into the proper column. 
+
+<img width="1407" alt="Screen Shot 2022-10-13 at 12 31 11 PM" src="https://user-images.githubusercontent.com/14644234/195654567-82113ec4-cc17-4ebf-8bb2-a70a61be62a5.png">
+ 
 ### How to edit a page's body content
 
+To edit a page's body content, simply select the Collection that the page is in on the Content section of the CMS. Then click the page you would like to edit. In the left hand editing pane, scroll down until you see a section titled 'Body Content' (or just 'Body' on some pages). Start editing here. Don't forget to click Save to save your changes.
+
+![Screenshot 2022-10-13 at 11-38-04 Beta-ADA Content Manager](https://user-images.githubusercontent.com/14644234/195654860-5be42d8d-7079-47e3-b3ff-25fd8b3c90c0.png)
+
 ### How to edit a page's front matter
+
+To edit a page's front matter, simply select the Collection that the page is in on the Content section of the CMS. Then click the page you would like to edit. In the left hand editing pane, you can start editing any section that is not labelled 'Body' or 'Body Content'. All of those sections will be front matter. 
+
+![Screenshot 2022-10-13 at 10-54-18 Beta-ADA Content Manager](https://user-images.githubusercontent.com/14644234/195655122-19f4eaab-e3b6-4945-b1e7-a98c981a8ae7.png)
 
 ***
 
