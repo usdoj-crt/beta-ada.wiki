@@ -191,3 +191,7 @@ Within each page file, there are 'name', 'label', 'file' and 'fields'.
 - 'Fields' are the editable sections of each page. This is how you can edit front matter or body content in a page.
   - Each 'Filed' must be associated with a [Netlify CMS Widget](https://www.netlifycms.org/docs/widgets/).
 - 'File' points to the location of the page you are editing. 
+
+You will need to add a new file to a collection every time a new is created. You should be able to copy the fields from existing pages and just change the 'name' and 'label' fields. 
+
+You will also need to add new Front Matter fields as they become available. You'll have to manually add them to each page that needs them.
