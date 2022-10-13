@@ -61,8 +61,17 @@ The editing pane allows you to change all of the fields in the front matter of t
 
 Each field is labelled, and those that are required are marked as such.
 
+The page content is editable either via a Rich Text editor, or if you are comfortable, via Markdown. You can toggle between Rich Text and Markdown using the purple toggle switch In the upper right hand corner.
+
+![Screenshot 2022-10-13 at 11-38-04 Beta-ADA Content Manager](https://user-images.githubusercontent.com/14644234/195642197-f9254e53-7585-42d8-a33e-c62ab711b2c0.png)
+
 #### Preview Pane
 
+Netlify generates a bare-bones preview of the page in the right hand side of the Content Editor page. The preview will not render any [Markdown Widgets](https://github.com/usdoj-crt/beta-ada/wiki/Markdown-widgets) as that must happen at build time. 
+
+You can also hide the preview by clicking on the eye icon on the right-hand side of the page. 
+
+![Screenshot 2022-10-13 at 11-38-11 Beta-ADA Content Manager](https://user-images.githubusercontent.com/14644234/195642247-8552bd87-29d4-4cab-9e9b-6bc6fcb3e138.png)
 
 ***
 
