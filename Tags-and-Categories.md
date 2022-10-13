@@ -60,23 +60,17 @@ a.	By this I mean you can leave a tag in a page’s frontmatter, but it the tag 
 b.	It makes sense to delete it from the front matter of pages it’s on, but it’s not critical.
 
 **Current list of tags:**
--	Artificial intelligence
--	child care
--	curb ramps
--	education
--	effective communications
--	eligibility criteria
--	employment
--	healthcare
--	intro
--	mobility devices
--	parking
--	service animals
--	title ii
--	title iii
--	web access
-
-
+  - artificial intelligence
+  - child care
+  - effective communication
+  - employment
+  - medical care
+  - mobility devices
+  - parking
+  - service animals
+  - title ii
+  - title iii
+  - web access
 
 ```liquid
 {% for tag in site.tags %}
