@@ -14,7 +14,7 @@ Quick Refs:
 
 Long Form Docs:
 
-[Content Editor documentation](#contentssection)
+[Content Editor documentation](#contents-section)
 
 [Developer/Configuration documentation](#configuration)
 
@@ -163,6 +163,13 @@ You can also change the Workflow status from within the Content Editor screen. S
 
 <img width="967" alt="Screen Shot 2022-10-13 at 12 01 15 PM" src="https://user-images.githubusercontent.com/14644234/195647701-8c25977b-db07-4858-90ce-79dd2325a2e3.png">
 
+***
+
+### Media Assets
+
+The media assets section is pretty straightforward. It allows you to upload, download, copy and delete images and other media assets. An important note is that the folder this is tied to is the /_assets/images folder. This folder is not appropriate for uploading PDFs. You will need a developer to upload pdfs. 
+
+![Screenshot 2022-10-13 at 13-21-15 Beta-ADA Content Manager](https://user-images.githubusercontent.com/14644234/195664170-74b928c1-904b-4bb9-83bb-073d988b883f.png)
 
 ***
 
