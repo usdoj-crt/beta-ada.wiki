@@ -10,13 +10,11 @@ It is highly configurable, and any page we add can be edited in the CMS. An impo
 
 ***
 
-### Content Editor
+### Contents Section
 
 #### Logging In
 
 To use Netlify CMS you need to have access to two systems: Github and Federalist. Note that once we migrate to Cloud.gov Pages content editors will only need write access to Github. Once you have access to both systems, you can log in to the CMS by navigating to beta.ada.gov/admin. Provide your login credentials on the subsequent screens.
-
-#### Editor
 
 After logging in you should see the This page is the Contents page:
 ![Screenshot 2022-10-13 at 09-43-03 Beta-ADA Content Manager](https://user-images.githubusercontent.com/14644234/195613595-5f75caf1-c75b-4b5d-a5e9-b6bfe28c3969.png)
@@ -44,6 +42,8 @@ On the Content page you will see a box on the left-hand side of the screen title
 ![Screenshot 2022-10-13 at 10-15-34 Beta-ADA Content Manager](https://user-images.githubusercontent.com/14644234/195627897-a8a744d9-9137-45fb-811f-482dc8641d8d.png)
 
 Here you can select the exact page you would like to edit. Clicking on any particular page name will open it in the Editor window.
+
+### Content Editor
 
 
 ***
