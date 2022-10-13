@@ -41,9 +41,17 @@ On the Content page you will see a box on the left-hand side of the screen title
 
 ![Screenshot 2022-10-13 at 10-15-34 Beta-ADA Content Manager](https://user-images.githubusercontent.com/14644234/195627897-a8a744d9-9137-45fb-811f-482dc8641d8d.png)
 
-Here you can select the exact page you would like to edit. Clicking on any particular page name will open it in the Editor window.
+Here you can select the exact page you would like to edit. Clicking on any particular page name will open it in the Editor page.
 
 ### Content Editor
+
+There are three sections in the Content Editor: the header, the editing pane and the preview pane.
+
+#### Header
+
+#### Editing Pane
+
+#### Preview Pane
 
 
 ***
