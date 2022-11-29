@@ -74,7 +74,7 @@ brew install node
 [Bundler](http://bundler.io/) is a tool for installing gem dependencies for a project. To use Bundler, which is a Ruby gem, you must install it first.  This is one of the instances where installing a gem globally is helpful, because it is intended to be used outside the context of any specific project, even though it is being used to manage the dependencies within a project:
 
 ```shell
-gem install bundler
+gem install bundler-1.17.3
 ```
 
 Nice work! Your computer should now be ready to run Jekyll-based projects!
