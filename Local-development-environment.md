@@ -3,8 +3,14 @@ This guide explains the basics of setting up a Jekyll development environment (i
 ## Before Starting
 There are a couple of pre-requisites that must be installed on your system before you can continue.
 
-### OS X Environments
-For more recent versions of OS X, the Xcode Command Line Tools are all that is required. You can install them directly with the following command in the Terminal:
+### OS X and beyond Environments
+For more recent versions of OS X, the Xcode program and Xcode Command Line Tools are required.
+
+First install XCode via the Apple App store. Install version 13.1 or higher. This installation will take a while.
+
+After installing Xcode, open the program once to extract the installed packages.
+
+Then you can install the Xcode Command Line Tools directly with the following command in the Terminal:
 
 ```shell
 xcode-select --install
@@ -21,11 +27,40 @@ It is also strongly recommended that you install [Homebrew](http://brew.sh/). Th
 If you use OS X, your system already has Ruby installed. The downside to this is that it is probably an out-of-date version and it is installed in a system-level directory which you should **not** modify as the host Operating System may rely on it for some of its functionality.
 
 You can ignore that default version and instead download and install Ruby yourself in a user-controlled directory that you can modify at will. 
-On a recent OS X system, the easiest way you can download and install Ruby is with [Homebrew](http://brew.sh/).
 
-```shell
-brew install ruby
-```
+The thing to do is install some extra software via Homebrew to install and select the correct version of Ruby. The current Ruby version we use is 2.7.4.
+
+All of the following steps occur in the command line of the terminal. Do not type the ‘%’ at the beginning, this is just a standard to indicate that you’re using the terminal. 
+
+1. Install ruby-install: https://github.com/postmodern/ruby-install
+ 
+```% brew install ruby-install```
+ 
+2. Install Ruby version 2.7.4
+ 
+```% ruby-install ruby 2.7.4```
+ 
+3. Install chruby: https://github.com/postmodern/chruby#readme
+ 
+```% brew install chruby```
+ 
+4. Add chruby to your .zshrc or .bashrc file:
+ 
+```% source /usr/local/share/chruby/chruby.sh```
+ 
+5. Restart your terminal.
+ 
+6. Change the ruby version to 2.7.4
+ 
+```% chruby ruby-2.7.4```
+ 
+7. Navigate to the beta-ada repository on your computer. 
+	
+```% cd then-whatever-the-path-to-your-beta-ada-repo-is```
+ 
+8. Run the build script:
+```% npm run build```
+
 
 ## Installing Node.js
 
