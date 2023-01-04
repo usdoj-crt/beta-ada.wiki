@@ -10,7 +10,6 @@ Attribute | Type | What it does
 `sidenav` | Boolean | _(optional)_ Set to `true` by default, setting to `false` will hide the side navigation
 `lead` | String | _(optional)_ Large text that renders below the `<H1 />`
 `short_title` | String| _(optional)_ Set if you want the side navigation title to differ from the page `title`
-`published` | Boolean| _(optional)_ Set to `false` to prevent the page from being published. Format: YYYY-MM-DD HH:MM:SS
 `disclaimer` | Boolean| _(optional)_ Set to `true` to show disclaimer about content being in beta. Format: YYYY-MM-DD HH:MM:SS
 `print` | Boolean | _(optional)_ Set to `true` to show the print page button
 `lang` | String | _(optional unless there is a translation)_ Set to the two letter abbreviation for the language the page is in
