@@ -8,6 +8,7 @@ Attribute | Type | What it does
 `permalink` | String | Path that the page renders relative to the site's `baseurl`
 `layout` | String | _(optional)_ Set to `page` by default
 `sidenav` | Boolean | _(optional)_ Set to `true` by default, setting to `false` will hide the side navigation
+`compact` | Boolean | _(optional)_ Set to `false` by default. When set to `true`, page width will be restricted for readability.
 `lead` | String | _(optional)_ Large text that renders below the `<H1 />`
 `short_title` | String| _(optional)_ Set if you want the side navigation title to differ from the page `title`
 `disclaimer` | Boolean| _(optional)_ Set to `true` to show disclaimer about content being in beta. Format: YYYY-MM-DD HH:MM:SS
