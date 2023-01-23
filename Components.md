@@ -66,7 +66,7 @@ To include the component anywhere in the page, place the following code in your 
 
 ### Common Alert
 
-The Common Alert is a component that creates an alert on the page. The alert can be set to appear either in the front matter as a listed attribute or with an include.
+The Common Alert is a component that creates an alert on the page. The alert can be set to appear either in the front matter as a listed attribute or with an include. The type and text attributes are required but the title and redirect are not.
 
 To include the component anywhere in the page, place the following code in your .md file:
 
