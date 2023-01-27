@@ -167,6 +167,10 @@ You can also change the Workflow status from within the Content Editor screen. S
 
 <img width="967" alt="Screen Shot 2022-10-13 at 12 01 15 PM" src="https://user-images.githubusercontent.com/14644234/195647701-8c25977b-db07-4858-90ce-79dd2325a2e3.png">
 
+Once your changes are approved, you can make them live by clicking the "Publish" button.
+
+Well done!
+
 ***
 
 ### Media Assets
