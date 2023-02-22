@@ -4,6 +4,8 @@ It is highly configurable, and any page we add can be edited in the CMS. An impo
 
 Quick Refs:
 
+[How to login](#how-to-login)
+
 [How to create a new page](#how-to-create-a-new-page)
 
 [How to change the workflow status of a page](#how-to-change-the-workflow-status-of-a-page)
@@ -25,6 +27,58 @@ Long Form Docs:
 [Netlify CMS Documentation (external)](https://www.netlifycms.org/docs/intro/)
 
 ***
+
+### How to login
+
+1. In order to access Netlify you will need the following account access:
+
+    a. A GitHub account with write access to the [ADA GitHub repository](https://github.com/usdoj-crt/beta-ada) 
+
+    b. A cloud.gov account 
+
+    c. A pages.cloud.gov account (sometimes referred to as Federalist) authorized to your GitHub account: 
+
+![1](https://user-images.githubusercontent.com/18104884/220660495-5c3f8fe2-1e28-4f1b-a7f9-16a07c8a5d14.png)
+
+
+2. Once you are given access to pages.cloud.gov (Cindy currently has the ability to do this. Note that emails need to be entered in lowercase.), start by logging into pages.cloud.gov using your cloud.gov credentials: 
+
+<img width="368" alt="2" src="https://user-images.githubusercontent.com/18104884/220660546-0876b93c-5a2c-490e-abdb-e2a81377a617.png">
+
+
+3. When you click to Login with cloud.gov you will see this screen, click Agree and Continue: 
+
+<img width="387" alt="3" src="https://user-images.githubusercontent.com/18104884/220660621-0514e446-d98e-4229-9795-7b651ea5875c.png">
+
+
+4. Log into cloud.gov using your DOJ credentials by selecting DOJ.gov on the next screen: 
+
+<img width="323" alt="4" src="https://user-images.githubusercontent.com/18104884/220660648-ca3f2b23-5e9d-4f5f-a564-4d39fe5b3847.png">
+
+
+5. You will be redirected back to pages.cloud.gov and you should see a button in the top right of the page to connect with GitHub. Click it to trigger a dialog to authorize cloud.gov on your GitHub account and then confirm with the Authorize button: 
+
+<img width="175" alt="5" src="https://user-images.githubusercontent.com/18104884/220660696-0dd6e65b-42a4-4fca-ab6d-47c417cd36c4.png">
+
+<img width="430" alt="6" src="https://user-images.githubusercontent.com/18104884/220660729-1fecb89c-4f61-4b53-9eeb-f5c1680ef0c3.png">
+
+
+6. You may need to use 2 factor authentication to verify your GitHub account: 
+
+<img width="282" alt="7" src="https://user-images.githubusercontent.com/18104884/220660819-38d23df9-4631-4b9f-bad4-3ee6004b3a01.png">
+
+
+7. Navigate to ada.gov/admin and log into Netlify with your GitHub account 
+
+GitHub: 
+
+![8](https://user-images.githubusercontent.com/18104884/220660891-1ebd657b-f349-4745-86ce-f8d6ee0d242a.png)
+
+
+8. If you see the below error message, you need to navigate to pages.cloud.gov and log in again. Here, Federalist is referring to pages.cloud.gov. 
+
+<img width="522" alt="9" src="https://user-images.githubusercontent.com/18104884/220660925-c37d0bca-38f5-4f47-bcb3-201c6900aca7.png">
+
 
 ### How to create a new page
 
