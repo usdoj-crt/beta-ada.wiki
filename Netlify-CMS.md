@@ -225,7 +225,9 @@ Once your changes are approved, you can make them live by clicking the "Publish"
 
 Well done!
 
-## GitHub to Netlify workflow
+***
+
+### GitHub to Netlify workflow
 
 It is possible to surface content changes in Netlify using GitHub with the following steps:
 
@@ -234,6 +236,7 @@ It is possible to surface content changes in Netlify using GitHub with the follo
 3. Once the PR is created, tag it with [netlify-cms/draft](https://github.com/usdoj-crt/beta-ada/labels/netlify-cms%2Fdraft).
  
 ***
+
 ### Media Assets
 
 The media assets section is pretty straightforward. It allows you to upload, download, copy and delete images and other media assets. An important note is that the folder this is tied to is the /_assets/images folder. This folder is not appropriate for uploading PDFs. You will need a developer to upload pdfs. 
