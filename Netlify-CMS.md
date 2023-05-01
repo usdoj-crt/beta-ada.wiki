@@ -14,6 +14,8 @@ Quick Refs:
 
 [How to edit a page's front matter](#how-to-edit-a-pages-front-matter)
 
+[Github to Netlify workflow](#github-to-netlify-workflow)
+
 Long Form Docs:
 
 [Content Editor documentation](#content-editor)
@@ -120,6 +122,16 @@ To edit a page's front matter, simply select the Collection that the page is in 
 
 ![Screenshot 2022-10-13 at 10-54-18 Beta-ADA Content Manager](https://user-images.githubusercontent.com/14644234/195655122-19f4eaab-e3b6-4945-b1e7-a98c981a8ae7.png)
 
+### GitHub to Netlify workflow
+
+It is possible to surface content changes in Netlify using GitHub with the following steps:
+
+1. Make the changes on a branch with the following pattern: cms/[COLLECTION-NAME]/[ENTRY-NAME] (i.e. cms/topics/telemedicine). Note that the branch should only contain edits to one file.
+2. Create a PR as normal.
+3. Once the PR is created, tag it with [netlify-cms/draft](https://github.com/usdoj-crt/beta-ada/labels/netlify-cms%2Fdraft).
+
+![image](https://user-images.githubusercontent.com/18104884/235470243-bcb53eb2-2d45-48b0-a671-7f11d0205b83.png)
+
 ***
 
 ### Contents Section
@@ -225,16 +237,6 @@ Once your changes are approved, you can make them live by clicking the "Publish"
 
 Well done!
 
-***
-
-### GitHub to Netlify workflow
-
-It is possible to surface content changes in Netlify using GitHub with the following steps:
-
-1. Make the changes on a branch with the following pattern: cms/[COLLECTION-NAME]/[ENTRY-NAME] (i.e. cms/topics/telemedicine). Note that the branch should only contain edits to one file.
-2. Create a PR as normal.
-3. Once the PR is created, tag it with [netlify-cms/draft](https://github.com/usdoj-crt/beta-ada/labels/netlify-cms%2Fdraft).
- 
 ***
 
 ### Media Assets
