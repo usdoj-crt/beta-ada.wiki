@@ -41,13 +41,13 @@ card:
 
 ## Index page Hero
  
-Currently, the index page has hero image associated with it. This hero image optionally contains a heading, content, and a news-widget. Hero should have the following parameters:
+Currently, the index page has hero image associated with it. This is configured in the front matter of the index page. This hero image optionally contains a heading, content, and a news-widget. Hero should have the following parameters:
 
-* **alt**: This is a subobject for the hero's alt attribute that alt must have the following parameters:
+* **alt**: This is a subobject for the hero's alt attribute that must have the following parameters:
     * **desktop**: This is the alt text that will be used when the client is on desktop for the image
     * **mobile**: This is the alt text that will be used when the client is on mobile for the image
 
-* **heading**: This is the heading or title text that will appear along with the hero image
+* **heading**: This is the heading text that will appear along with the hero image
 
 Hero may optionally have any combination of the following parameters:
 
