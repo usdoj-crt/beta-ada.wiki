@@ -38,3 +38,44 @@ card:
   position: top # Alignment of photo within card (optional)
   href: /topics/intro-to-ada/
 ```
+
+## Index page Hero
+ 
+Currently, the index page has hero image associated with it. This hero image optionally contains a heading, content, and a news-widget. Hero should have the following parameters:
+
+* **alt**: This is a subobject for the hero's alt attribute that alt must have the following parameters:
+    * **desktop**: This is the alt text that will be used when the client is on desktop for the image
+    * **mobile**: This is the alt text that will be used when the client is on mobile for the image
+
+* **heading**: This is the heading or title text that will appear along with the hero image
+
+Hero may optionally have any combination of the following parameters:
+
+* **content**: This is typically a paragraph of text that displays underneath the heading.
+* **news-widget**: news-widget is an information box that will appear underneath the heading and underneath of 'content' if it is populated. It is used to highlight and link to a particular news item. It should have the following parameters:
+    * **title**: This is heading text that appears inside of the news item widget and is used to describe the item we should be linking to
+    * **link**: This is a subobject for the news-widget's link. It is displayed as a button. It should have the following parameters:
+        * **text**: the link's text that will appear inside of the button
+        * **href**: the actual link to the content we want to link to
+ 
+
+An example of how hero may be configured is as follows:
+
+```
+hero:
+  alt:
+    desktop: |-
+      Three people, two with visible disabilities, relaxing and talking outside.
+    mobile: |-
+      Five people, some with visible disabilities, hanging out on a rooftop deck while talking and laughing.
+  heading: |-
+    The Americans with Disabilities Act (ADA) protects people with disabilities from discrimination.
+  content: |-
+    Disability rights are civil rights. From voting to parking, the ADA is a law that protects people with disabilities in many areas of public life.
+  news-widget:
+    title: |-
+      Find out more about our work in the Civil Rights Division
+    link:
+      text: Learn More
+      href: https://www.justice.gov/crt/our-work
+```
